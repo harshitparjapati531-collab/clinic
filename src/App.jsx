@@ -12,6 +12,8 @@ import ErrorPage from "./Pages/ErrorPage";
 import PrivacyPolicy from "./Components/PrivacyPolicy";
 import TermsAndConditionPolicy from "./Components/TermsAndConditionPolicy";
 import TestimonialPage from "./Pages/TestimonialPage";
+import AdminHomePage from "./Pages/Admin/AdminHomePage";
+
 
 export default function App() {
   return (
