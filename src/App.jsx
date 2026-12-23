@@ -13,7 +13,7 @@ import PrivacyPolicy from "./Components/PrivacyPolicy";
 import TermsAndConditionPolicy from "./Components/TermsAndConditionPolicy";
 import TestimonialPage from "./Pages/TestimonialPage";
 import AdminHomePage from "./Pages/Admin/AdminHomePage";
-
+import AdminMainCategoryPage from "./Pages/Admin/MainCategory/AdminMainCategoryPage";
 
 export default function App() {
   return (
@@ -30,6 +30,13 @@ export default function App() {
           <Route path="/testimonial" element={<TestimonialPage />} />
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           <Route path="/tc" element={<TermsAndConditionPolicy />} />
+
+          {/* Admin Routes */}
+          <Route path="/admin" element={<AdminHomePage />} />
+          <Route
+            path="/admin/maincategory"
+            element={<AdminMainCategoryPage />}
+          />
           <Route path="/*" element={<ErrorPage />} />
         </Routes>
         <Footer />
